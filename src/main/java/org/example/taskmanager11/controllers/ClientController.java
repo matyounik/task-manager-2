@@ -52,7 +52,7 @@ public class ClientController {
 
     @GetMapping("change-password")
     public String changePasswordForm() {
-        return "change-password"; // страница с формой для смены пароля
+        return "change-password";
     }
 
     @PostMapping("change-password")
